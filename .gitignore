@@ -1,0 +1,8 @@
+# Modullar (Buni server o'zi o'rnatib oladi)
+node_modules/
+
+# Maxfiy kalitlar va muhit o'zgaruvchilari (Kelajak uchun)
+.env
+
+# Mac kompyuterlari avtomatik yaratadigan axlat fayl
+.DS_Store
